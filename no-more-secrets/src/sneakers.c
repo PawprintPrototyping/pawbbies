@@ -22,14 +22,14 @@ int main(void) {
 	char *head3Center    = "545 Aldo Ave Ste #24, Santa Clara CA";
 	char *head4Center    = "************        Container Spin-upper 9001       ************";
 	char *head5Center    = "================================================================";
-	char *menu1          = "[1] Open House every Tuesday, 5:30pm (Code Prog: 485-UWU)";
-	char *menu2          = "[2] General Body Meeting Last Tuesday Every Month (Code Lim: XD)";
-	char *menu3          = "[3] Regular Classes and Interest Groups!  (Code Tran:  OWO-69)";
-	char *menu4          = "[4] The Bay's Premiere Furry Hackerspace  (Sec. Code: LATHE420)";
-	char *menu5          = "[5] Send drones to Noisebridge/Hacker Dojo  (Entry Auth. Req.)";
-	char *menu6          = "[6] Remote Operator Logon/Logoff";
+	char *menu1          = "[x] Open House every Tuesday, 5:30pm (Code Prog: 485-UWU)";
+	char *menu2          = "[x] General Body Meeting Last Tuesday Every Month (Code Lim: XD)";
+	char *menu3          = "[x] Regular Classes and Interest Groups!  (Code Tran:  OWO-69)";
+	char *menu4          = "[x] The Bay's Premiere Furry Hackerspace  (Sec. Code: LATHE420)";
+	char *menu5          = "[x] LGBTQ Friendly  (U+1F3F3 U+FE0F U+200D U+1F308)";
+	char *menu6          = "[x] Building Community Since April 1st, 2020";
 	char *foot1Center    = "================================================================";
-	char *foot2Center    = "[ ] Select Option or ESC to Abort";
+	char *foot2Center    = "Uwu OwO Uwu OwO Uwu OwO Uwu OwO Uwu OwO Uwu OwO Uwu OwO Uwu OwO ";
 
 	// Get terminal width for centering. Fall back to a standard 80
 	// columns when there's no window size to query
